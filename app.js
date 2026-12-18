@@ -66,7 +66,7 @@ onAuthStateChanged(auth, async (user) => {
   loginBox.hidden = true;
   albumBox.hidden = false;
 
-  const isAdmin = user.email === ADMIN && user.emailVerified;
+  const isAdmin = user.email === ADMIN;
 
   document.getElementById("uploadArea").hidden = !isAdmin;
 

@@ -1,12 +1,46 @@
+
 <!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>আমাদের স্মৃতির অ্যালবাম</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>আমাদের স্মৃতির অ্যালবাম ❤️</title>
+<style>
+body{margin:0;background:#fff7f5;font-family:Arial,sans-serif;color:#49352f}
+header{background:#9c5369;color:white;text-align:center;padding:25px}
+main{max-width:600px;margin:25px auto;padding:15px}
+.box{background:white;padding:20px;border-radius:16px;margin-bottom:18px;box-shadow:0 3px 12px #0001}
+input{width:100%;padding:12px;margin:8px 0;box-sizing:border-box;border:1px solid #ddd;border-radius:8px}
+button{background:#9c5369;color:white;border:0;padding:12px 20px;border-radius:8px;margin:5px;cursor:pointer}
+#gallery img{width:100%;border-radius:12px;margin:10px 0}
+[hidden]{display:none!important}
+</style>
 </head>
 <body>
-<h1>আমাদের স্মৃতির অ্যালবাম ❤️</h1>
-<p>পরিবারের সুন্দর স্মৃতিগুলো এখানে জমা থাকবে।</p>
+<header>
+<h2>আমাদের স্মৃতির অ্যালবাম ❤️</h2>
+<p>পরিবারের ভালোবাসা ও স্মৃতির ঠিকানা</p>
+</header>
+<main>
+<div class="box" id="loginBox">
+<h3>লগইন করো</h3>
+<input id="email" type="email" placeholder="তোমার Gmail">
+<input id="password" type="password" placeholder="পাসওয়ার্ড">
+<button id="loginBtn">লগইন</button>
+</div>
+
+<div class="box" id="albumBox" hidden>
+<h3>আমাদের পরিবারের অ্যালবাম 📸</h3>
+<button id="logoutBtn">লগআউট</button>
+<div id="uploadArea" hidden>
+<h3>নতুন ছবি যোগ করো</h3>
+<input id="photoFile" type="file" accept="image/*">
+<button id="uploadBtn">ছবি আপলোড</button>
+</div>
+<div id="gallery"></div>
+</div>
+<p id="status"></p>
+</main>
+<script type="module" src="app.js"></script>
 </body>
 </html>
